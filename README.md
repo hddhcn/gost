@@ -5,6 +5,9 @@
 bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/gost/main/install-gost.sh)
 ```
 
+```bash
+bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/gost/main/install-gost1.sh)
+```
 * 若提示没有curl或wget，先安装即可
 * Ubuntu/Debian：apt-get install -y curl wget
 * Alpine：apk add curl wget
