@@ -25,7 +25,7 @@ set -Eeuo pipefail
 REPO="go-gost/gost"
 API_LATEST="https://api.github.com/repos/${REPO}/releases/latest"
 DOWNLOAD_BASE="https://github.com/${REPO}/releases/download"
-INSTALL_PATH="/usr/bin"
+INSTALL_PATH="/usr/bin/gost"
 CONFIG_DIR="/etc/gost"
 
 VERSION="${GOST_VERSION:-}"
@@ -249,7 +249,7 @@ main() {
 
   local installed_ver
   installed_ver="$("${INSTALL_PATH}" -V 2>&1)"
-  log "安装完成: ${installed_ver%%$'\n'*} → ${INSTALL_DIR}/gost"
+  log "安装完成: ${installed_ver%%$'\n'*}"
   if [[ -x /usr/local/bin/gost ]]; then
     warn "检测到旧路径 /usr/local/bin/gost 仍存在，PATH 可能优先调用它；确认不需要后可删除: rm -f /usr/local/bin/gost"
   fi
