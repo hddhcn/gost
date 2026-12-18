@@ -25,7 +25,7 @@ set -Eeuo pipefail
 REPO="go-gost/gost"
 API_LATEST="https://api.github.com/repos/${REPO}/releases/latest"
 DOWNLOAD_BASE="https://github.com/${REPO}/releases/download"
-INSTALL_PATH="/usr/bin/gost"
+INSTALL_PATH="/usr/bin"
 CONFIG_DIR="/etc/gost"
 
 VERSION="${GOST_VERSION:-}"
