@@ -5,7 +5,7 @@ umask 022
 
 readonly REPO="go-gost/gost"
 readonly LATEST_URL="https://github.com/${REPO}/releases/latest"
-INSTALL_DIR="${GOST_INSTALL_DIR:-/usr/local/bin}"
+INSTALL_DIR="${GOST_INSTALL_DIR:-/usr/bin}"
 TMP_DIR=""
 NEW_BIN=""
 
