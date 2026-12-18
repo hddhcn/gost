@@ -249,7 +249,7 @@ main() {
 
   local installed_ver
   installed_ver="$("${INSTALL_PATH}" -V 2>&1)"
-  log "安装完成: ${installed_ver%%$'\n'*}"
+  log "安装完成: ${installed_ver%%$'\n'*} → ${INSTALL_DIR}/gost"
   if [[ -x /usr/local/bin/gost ]]; then
     warn "检测到旧路径 /usr/local/bin/gost 仍存在，PATH 可能优先调用它；确认不需要后可删除: rm -f /usr/local/bin/gost"
   fi
